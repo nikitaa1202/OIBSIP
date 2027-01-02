@@ -26,3 +26,11 @@ Python 3 is needed. No extra libraries.
 
 ## Note
 BMI is a rough screening number, not a medical diagnosis.
+
+## Window version (Advanced)
+`bmi_calculator_gui.py` adds a keypad, colour-coded results, records for different users (SQLite), a history list, a BMI trend graph and input and database error handling.
+
+    python -m pip install -r requirements.txt
+    python bmi_calculator_gui.py
+
+Keep `bmi_calculator.py` in the same folder. Records are saved on your computer in `bmi_records.db`, which is not uploaded to GitHub.
